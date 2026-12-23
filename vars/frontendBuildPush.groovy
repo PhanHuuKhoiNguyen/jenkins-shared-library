@@ -3,7 +3,7 @@ def call() {
     unstash 'frontend-verified-artifact'
     sh '''
         set -eu
-        test "$HARBOR_REGISTRY" = habor.thangnguyen.id.vn
+        test "$HARBOR_REGISTRY" =  harbor.phanhuukhoinguyen.id.vn
         test "$HARBOR_TEST_PROJECT" = repair-shop-dev
         (cd artifacts && sha256sum -c SHA256SUMS)
         mkdir -p image-context
